@@ -1,6 +1,6 @@
 ##  README describing setup, libraries used, and how to run locally.
 
-1. ##  Setup
+### 1. Setup
 
  #Backend Setup
    1. Navigate to the backend folder:
@@ -9,7 +9,7 @@
    #### Create and activate a virtual environment:
     python3 -m venv venv
     source venv/bin/activate
-   ## Install all dependencies:
+   ### Install all dependencies:
      pip install -r requirements.txt
  #Frontend Setup
     ### Navigate to the frontend folder:
@@ -17,7 +17,7 @@
    ##Install all dependencies:
      npm install
 
-2. ### Libraries Used
+ ### 2. Libraries Used
     Backend (Python)
 
     FastAPI → lightweight Python web framework to handle API routes
@@ -46,7 +46,7 @@
 
     @react-three/drei → helper utilities for creating 3D scenes easily
 
-3. ### How to Run Locally
+ ### 3. How to Run Locally
     # How to Run Locally
      # Step 1: Start the Backend Server
     cd backend
